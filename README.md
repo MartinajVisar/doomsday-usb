@@ -6,7 +6,7 @@ An offline library on a USB stick, in Albanian and English. It is for places whe
 
 Plug it in, open the launcher and search Wikipedia, medical and practical guides, and maps, with no connection needed.
 
-> **Status: planning and early prototype.** There is nothing to download yet. The lists below describe what we intend to build.
+> **Status: planning and early prototype.** There is no finished stick yet. This repository has the content list and a first download script; most of what is described below is still to be built.
 
 ## Why
 
@@ -37,6 +37,23 @@ Sizes are estimates until the real files are measured. The target is a 128 GB st
 
 Being considered for later: gardening, repair and off-grid energy collections, and an optional local AI assistant that links its answers to pages in the library.
 
+## Try the download script
+
+You need a computer with Python 3.9 or newer. Nothing else has to be installed.
+
+```
+python3 download.py list              # what is available, and how big it is
+python3 download.py get map-albania   # a small first test, about 52 MB
+python3 download.py get all --to /path/to/usb
+python3 download.py verify --to /path/to/usb
+```
+
+The script finds the newest edition, continues interrupted downloads, and checks every file against the checksum its publisher provides. It also saves a record of sources, dates and licences next to the files.
+
+Format the stick as exFAT, because FAT32 cannot hold files over 4 GB. You need the free [Kiwix](https://kiwix.org) reader to open the Wikipedia files. The map files are raw data and cannot be opened in a map app yet.
+
+See [CONTENT.md](CONTENT.md) for the full content and licence list.
+
 ## What this repository will hold
 
 - the launcher and offline search, in Albanian and English
@@ -65,8 +82,10 @@ We also follow these rules:
 
 ## Roadmap
 
-- [ ] Publish the content list and licence register
-- [ ] Write the download and verification scripts
+- [x] Publish the first content and licence list
+- [x] Write the first download and verification script
+- [ ] Test it with the full content set
+- [ ] Convert the map data for an offline map viewer
 - [ ] Build a first launcher with search
 - [ ] Draft the "Start here" guides in Albanian
 - [ ] Test on Windows, macOS, Linux, Android and iPhone

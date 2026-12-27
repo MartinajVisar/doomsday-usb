@@ -1,0 +1,406 @@
+{
+  "format": 1,
+  "updated": "2026-12-27",
+  "items": [
+    {
+      "id": "wikipedia-sq",
+      "title": "Albanian Wikipedia, with images",
+      "group": "library",
+      "languages": [
+        "sq"
+      ],
+      "status": "ready",
+      "source": "Wikipedia, packaged by Kiwix",
+      "source_url": "https://library.kiwix.org",
+      "licence": "CC BY-SA 4.0 (text); images have their own licences",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "Text from Wikipedia contributors, CC BY-SA 4.0. Offline file by Kiwix/openZIM.",
+      "to_check": "Image licences before a release",
+      "approx_mb": 1300,
+      "fetch": {
+        "type": "kiwix",
+        "book": "wikipedia_sq_all_maxi"
+      }
+    },
+    {
+      "id": "wikipedia-en",
+      "title": "English Wikipedia, full text without images",
+      "group": "library",
+      "languages": [
+        "en"
+      ],
+      "status": "ready",
+      "source": "Wikipedia, packaged by Kiwix",
+      "source_url": "https://library.kiwix.org",
+      "licence": "CC BY-SA 4.0 (text); images have their own licences",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "Text from Wikipedia contributors, CC BY-SA 4.0. Offline file by Kiwix/openZIM.",
+      "to_check": "Any remaining media before a release",
+      "approx_mb": 52700,
+      "fetch": {
+        "type": "kiwix",
+        "book": "wikipedia_en_all_nopic"
+      }
+    },
+    {
+      "id": "wikimed-en",
+      "title": "Medical Wikipedia (WikiMed), with images",
+      "group": "library",
+      "languages": [
+        "en"
+      ],
+      "status": "ready",
+      "source": "Wikipedia, packaged by Kiwix",
+      "source_url": "https://library.kiwix.org",
+      "licence": "CC BY-SA 4.0 (text); images have their own licences",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "Text from Wikipedia contributors, CC BY-SA 4.0. Offline file by Kiwix/openZIM.",
+      "to_check": "Image licences before a release; label it \"not reviewed by us\"",
+      "approx_mb": 1900,
+      "fetch": {
+        "type": "kiwix",
+        "book": "wikipedia_en_medicine_maxi"
+      }
+    },
+    {
+      "id": "map-albania",
+      "title": "Map data: Albania",
+      "group": "maps",
+      "languages": [
+        "local names"
+      ],
+      "status": "ready",
+      "source": "OpenStreetMap, extract by Geofabrik",
+      "source_url": "https://download.geofabrik.de/europe.html",
+      "licence": "ODbL 1.0",
+      "licence_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "credit": "© OpenStreetMap contributors, ODbL 1.0. Extract by Geofabrik GmbH.",
+      "to_check": "Raw data: must be converted for the map viewer",
+      "approx_mb": 52,
+      "fetch": {
+        "type": "geofabrik",
+        "region": "albania"
+      }
+    },
+    {
+      "id": "map-kosovo",
+      "title": "Map data: Kosovo",
+      "group": "maps",
+      "languages": [
+        "local names"
+      ],
+      "status": "ready",
+      "source": "OpenStreetMap, extract by Geofabrik",
+      "source_url": "https://download.geofabrik.de/europe.html",
+      "licence": "ODbL 1.0",
+      "licence_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "credit": "© OpenStreetMap contributors, ODbL 1.0. Extract by Geofabrik GmbH.",
+      "to_check": "Raw data: must be converted for the map viewer",
+      "approx_mb": 30,
+      "fetch": {
+        "type": "geofabrik",
+        "region": "kosovo"
+      }
+    },
+    {
+      "id": "map-montenegro",
+      "title": "Map data: Montenegro",
+      "group": "maps",
+      "languages": [
+        "local names"
+      ],
+      "status": "ready",
+      "source": "OpenStreetMap, extract by Geofabrik",
+      "source_url": "https://download.geofabrik.de/europe.html",
+      "licence": "ODbL 1.0",
+      "licence_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "credit": "© OpenStreetMap contributors, ODbL 1.0. Extract by Geofabrik GmbH.",
+      "to_check": "Raw data: must be converted for the map viewer",
+      "approx_mb": 33,
+      "fetch": {
+        "type": "geofabrik",
+        "region": "montenegro"
+      }
+    },
+    {
+      "id": "map-macedonia",
+      "title": "Map data: North Macedonia",
+      "group": "maps",
+      "languages": [
+        "local names"
+      ],
+      "status": "ready",
+      "source": "OpenStreetMap, extract by Geofabrik",
+      "source_url": "https://download.geofabrik.de/europe.html",
+      "licence": "ODbL 1.0",
+      "licence_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "credit": "© OpenStreetMap contributors, ODbL 1.0. Extract by Geofabrik GmbH.",
+      "to_check": "Raw data: must be converted for the map viewer",
+      "approx_mb": 29,
+      "fetch": {
+        "type": "geofabrik",
+        "region": "macedonia"
+      }
+    },
+    {
+      "id": "map-greece",
+      "title": "Map data: Greece",
+      "group": "maps",
+      "languages": [
+        "local names"
+      ],
+      "status": "ready",
+      "source": "OpenStreetMap, extract by Geofabrik",
+      "source_url": "https://download.geofabrik.de/europe.html",
+      "licence": "ODbL 1.0",
+      "licence_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "credit": "© OpenStreetMap contributors, ODbL 1.0. Extract by Geofabrik GmbH.",
+      "to_check": "Raw data: must be converted for the map viewer",
+      "approx_mb": 328,
+      "fetch": {
+        "type": "geofabrik",
+        "region": "greece"
+      }
+    },
+    {
+      "id": "map-serbia",
+      "title": "Map data: Serbia",
+      "group": "maps",
+      "languages": [
+        "local names"
+      ],
+      "status": "ready",
+      "source": "OpenStreetMap, extract by Geofabrik",
+      "source_url": "https://download.geofabrik.de/europe.html",
+      "licence": "ODbL 1.0",
+      "licence_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "credit": "© OpenStreetMap contributors, ODbL 1.0. Extract by Geofabrik GmbH.",
+      "to_check": "Raw data: must be converted for the map viewer",
+      "approx_mb": 234,
+      "fetch": {
+        "type": "geofabrik",
+        "region": "serbia"
+      }
+    },
+    {
+      "id": "map-bosnia-herzegovina",
+      "title": "Map data: Bosnia and Herzegovina",
+      "group": "maps",
+      "languages": [
+        "local names"
+      ],
+      "status": "ready",
+      "source": "OpenStreetMap, extract by Geofabrik",
+      "source_url": "https://download.geofabrik.de/europe.html",
+      "licence": "ODbL 1.0",
+      "licence_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "credit": "© OpenStreetMap contributors, ODbL 1.0. Extract by Geofabrik GmbH.",
+      "to_check": "Raw data: must be converted for the map viewer",
+      "approx_mb": 156,
+      "fetch": {
+        "type": "geofabrik",
+        "region": "bosnia-herzegovina"
+      }
+    },
+    {
+      "id": "map-croatia",
+      "title": "Map data: Croatia",
+      "group": "maps",
+      "languages": [
+        "local names"
+      ],
+      "status": "ready",
+      "source": "OpenStreetMap, extract by Geofabrik",
+      "source_url": "https://download.geofabrik.de/europe.html",
+      "licence": "ODbL 1.0",
+      "licence_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "credit": "© OpenStreetMap contributors, ODbL 1.0. Extract by Geofabrik GmbH.",
+      "to_check": "Raw data: must be converted for the map viewer",
+      "approx_mb": 194,
+      "fetch": {
+        "type": "geofabrik",
+        "region": "croatia"
+      }
+    },
+    {
+      "id": "map-bulgaria",
+      "title": "Map data: Bulgaria",
+      "group": "maps",
+      "languages": [
+        "local names"
+      ],
+      "status": "ready",
+      "source": "OpenStreetMap, extract by Geofabrik",
+      "source_url": "https://download.geofabrik.de/europe.html",
+      "licence": "ODbL 1.0",
+      "licence_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "credit": "© OpenStreetMap contributors, ODbL 1.0. Extract by Geofabrik GmbH.",
+      "to_check": "Raw data: must be converted for the map viewer",
+      "approx_mb": 173,
+      "fetch": {
+        "type": "geofabrik",
+        "region": "bulgaria"
+      }
+    },
+    {
+      "id": "map-romania",
+      "title": "Map data: Romania",
+      "group": "maps",
+      "languages": [
+        "local names"
+      ],
+      "status": "ready",
+      "source": "OpenStreetMap, extract by Geofabrik",
+      "source_url": "https://download.geofabrik.de/europe.html",
+      "licence": "ODbL 1.0",
+      "licence_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "credit": "© OpenStreetMap contributors, ODbL 1.0. Extract by Geofabrik GmbH.",
+      "to_check": "Raw data: must be converted for the map viewer",
+      "approx_mb": 321,
+      "fetch": {
+        "type": "geofabrik",
+        "region": "romania"
+      }
+    },
+    {
+      "id": "map-slovenia",
+      "title": "Map data: Slovenia",
+      "group": "maps",
+      "languages": [
+        "local names"
+      ],
+      "status": "ready",
+      "source": "OpenStreetMap, extract by Geofabrik",
+      "source_url": "https://download.geofabrik.de/europe.html",
+      "licence": "ODbL 1.0",
+      "licence_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "credit": "© OpenStreetMap contributors, ODbL 1.0. Extract by Geofabrik GmbH.",
+      "to_check": "Raw data: must be converted for the map viewer",
+      "approx_mb": 301,
+      "fetch": {
+        "type": "geofabrik",
+        "region": "slovenia"
+      }
+    },
+    {
+      "id": "map-turkey",
+      "title": "Map data: Turkey",
+      "group": "maps",
+      "languages": [
+        "local names"
+      ],
+      "status": "ready",
+      "source": "OpenStreetMap, extract by Geofabrik",
+      "source_url": "https://download.geofabrik.de/europe.html",
+      "licence": "ODbL 1.0",
+      "licence_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "credit": "© OpenStreetMap contributors, ODbL 1.0. Extract by Geofabrik GmbH.",
+      "to_check": "Raw data: must be converted for the map viewer",
+      "approx_mb": 628,
+      "fetch": {
+        "type": "geofabrik",
+        "region": "turkey"
+      }
+    },
+    {
+      "id": "start-here",
+      "title": "\"Start here\" guides: first aid, water, fire, shelter, food safety",
+      "group": "planned",
+      "languages": [
+        "sq"
+      ],
+      "status": "planned",
+      "source": "Written for this project",
+      "source_url": null,
+      "licence": "CC BY-SA 4.0",
+      "to_check": "Not written yet; medical parts need a doctor's review",
+      "approx_mb": null
+    },
+    {
+      "id": "school-sq",
+      "title": "School material: classics, maths, science",
+      "group": "planned",
+      "languages": [
+        "sq"
+      ],
+      "status": "planned",
+      "source": "Public-domain texts and our own",
+      "source_url": null,
+      "licence": "Public domain / CC BY-SA 4.0",
+      "to_check": "Rights for each text and edition",
+      "approx_mb": null
+    },
+    {
+      "id": "translation",
+      "title": "Offline translation: English to and from 10 languages, including Albanian",
+      "group": "planned",
+      "languages": [
+        "sq",
+        "en",
+        "others"
+      ],
+      "status": "planned",
+      "source": "Mozilla Firefox translation models",
+      "source_url": "https://github.com/mozilla/translations",
+      "licence": "Believed MPL-2.0",
+      "to_check": "Confirm the licence for each model; test quality in Albanian",
+      "approx_mb": 632
+    },
+    {
+      "id": "water-library",
+      "title": "Water Treatment Library",
+      "group": "planned",
+      "languages": [
+        "en"
+      ],
+      "status": "planned",
+      "source": "Kiwix",
+      "source_url": "https://library.kiwix.org",
+      "licence": "Unknown",
+      "to_check": "Licence of each book inside",
+      "approx_mb": 20
+    },
+    {
+      "id": "appropedia",
+      "title": "Appropedia: water, building, energy, food",
+      "group": "planned",
+      "languages": [
+        "en"
+      ],
+      "status": "planned",
+      "source": "Appropedia",
+      "source_url": "https://www.appropedia.org",
+      "licence": "CC BY-SA",
+      "to_check": "Exact version and images",
+      "approx_mb": 555
+    },
+    {
+      "id": "energypedia",
+      "title": "Energypedia: solar, biogas, stoves, small hydro and wind",
+      "group": "planned",
+      "languages": [
+        "en"
+      ],
+      "status": "planned",
+      "source": "Energypedia",
+      "source_url": "https://energypedia.info",
+      "licence": "Believed CC BY-SA",
+      "to_check": "Confirm the licence",
+      "approx_mb": 763
+    },
+    {
+      "id": "stackexchange",
+      "title": "Stack Exchange: gardening, DIY, outdoors, repair, cooking, radio",
+      "group": "planned",
+      "languages": [
+        "en"
+      ],
+      "status": "planned",
+      "source": "Stack Exchange",
+      "source_url": "https://stackexchange.com",
+      "licence": "CC BY-SA",
+      "to_check": "Version and credit format",
+      "approx_mb": 3680
+    }
+  ]
+}
