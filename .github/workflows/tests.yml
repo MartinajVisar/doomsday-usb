@@ -1,0 +1,29 @@
+name: Tests
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test the script
+        run: python3 -m unittest
+
+  live:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Find every file and its checksum
+        run: python3 download.py check
+      - name: Download and verify the Albania map
+        if: always()
+        run: |
+          python3 download.py get map-albania
+          python3 download.py verify
